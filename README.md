@@ -11,7 +11,7 @@ Game and tools developer in Belo Horizonte, Brazil. I build games, game engines 
 - **Grumblepets** ([grumblepets.com](https://grumblepets.com)): a web petting game.
 - **Baruque**: an Android app (pt-BR) that records sermons, transcribes and summarizes them with AI, and shows live captions for deaf users.
 - **LAN Stream**: a LAN remote desktop that streams a Linux Wayland host to a Mac client.
-- **hcsmith**: a headless 3D tool for AI agents (CLI and MCP) with glTF I/O, repair, reduction, UVs, baking, sculpt and cloth. *(Repository is private for now.)*
+- **hcsmith**: a headless 3D tool for AI agents (CLI and MCP) with glTF I/O, repair, reduction, UVs, baking, sculpt and cloth.
 - **Agent tooling**: a multi-agent coding setup with shared memory, built on Claude Code and Codex.
 
 ## ⭐ Public projects
